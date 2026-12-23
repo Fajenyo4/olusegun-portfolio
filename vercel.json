@@ -1,4 +1,9 @@
 {
+  "redirects": [
+    { "source": "/kajabi-expert.html", "destination": "https://olusegunfajenyo.com.ng/kajabi-expert", "permanent": true },
+    { "source": "/kajabi-expert", "destination": "https://olusegunfajenyo.com.ng/kajabi-expert", "permanent": true },
+    { "source": "/((?!google8ff534d7cfc8e547\\.html|a21e02d05b1749db8ae57783612ea221\\.txt|robots\\.txt|sitemap\\.xml).*)", "destination": "https://olusegunfajenyo.com.ng/", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/kajabi-expert", "destination": "/kajabi-expert.html" }
   ]
